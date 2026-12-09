@@ -9,7 +9,7 @@
     <groupId1>com.demo</groupId>
     <artifactId>maven-jenkins-demo</artifactId>
     <version>1.0</version>
-xxxxxxxxxx
+x
     <properties>
         <maven.compiler.source>21</maven.compiler.source>
         <maven.compiler.target>21</maven.compiler.target>
